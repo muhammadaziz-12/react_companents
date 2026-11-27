@@ -1,0 +1,13 @@
+
+.buy-btn {
+  background: #4198e8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 7px 22px;
+  cursor: pointer;
+}
+
+.buy-btn:hover {
+  background: #247acb;
+}

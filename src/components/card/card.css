@@ -1,0 +1,23 @@
+
+.card {
+  width: 33.33%;
+  border: 2px solid #aab5bd;
+  border-radius: 10px;
+  text-align: center;
+  padding: 12px 5px;
+}
+
+.product-icon {
+  font-size: 45px;
+  margin-bottom: 8px;
+}
+
+.card h3 {
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: #555;
+  margin-bottom: 10px;
+}

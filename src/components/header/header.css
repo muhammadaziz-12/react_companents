@@ -1,0 +1,11 @@
+
+.header {
+  background: #203f60;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+
+.header h2 {
+  font-size: 22px;
+}
